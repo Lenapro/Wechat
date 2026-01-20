@@ -1,0 +1,32 @@
+.custom-sider {
+    background-color: #fff;
+  }
+  
+  .custom-menu {
+    background-color: #fff;
+  }
+  
+  .custom-menu-item {
+    font-size: 16px;
+    color: #fff;
+  }
+  
+  .custom-menu-item:hover {
+    background-color: #fff ;
+    color: #fff;
+  }
+  
+  .custom-menu-item-selected {
+    background-color: #fff !important;
+    color: #fff !important;
+  }
+  
+  .custom-menu-item-danger {
+    color: #ff4d4f;
+  }
+  
+  .custom-menu-item-danger:hover {
+    background-color: #fff ;
+    color: #ff4d4f;
+  }
+  
